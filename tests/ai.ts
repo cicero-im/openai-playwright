@@ -8,7 +8,8 @@ const options: SetupOptions = {
   model: "qwen2.5-7b-instruct-1m",
   // model: "deepseek-r1-distill-llama-8b",
   baseURL: "http://localhost:1234/v1/",
-  apiKey: ""
+  apiKey: "",
+  timeout: 300_000
 };
 
 const { ai, aiSuggest } = setup(options);
